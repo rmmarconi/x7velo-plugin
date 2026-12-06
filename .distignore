@@ -25,5 +25,10 @@
 /eslint.config.cjs
 /assets/src/__tests__
 /bin
-# languages/ ships as is: x7velo.pot, *.po, *.mo and the JS translation *.json (WP.org allows them).
+# Only languages/x7velo.pot ships: translations come from translate.wordpress.org language packs
+# (WP.org review, 2026-11). The .po stays in git as the source to import there.
+/languages/*.po
+/languages/*.mo
+/languages/*.json
+/languages/*.l10n.php
 /.github-public

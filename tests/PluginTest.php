@@ -35,26 +35,13 @@ final class PluginTest extends WP_UnitTestCase {
 	}
 
 	/**
-	 * Bundled translations are registered on `init`, never earlier (WP 6.7+ warns about
-	 * translations loaded before it), from the plugin's languages/ folder.
+	 * No load_plugin_textdomain(): WordPress.org language packs load just in time (WP 4.6+).
 	 */
-	public function test_textdomain_is_registered_on_init_from_languages_dir(): void {
+	public function test_textdomain_is_not_loaded_by_the_plugin(): void {
 		$plugin = new Plugin( X7VELO_PLUGIN_FILE, X7VELO_VERSION );
 		$plugin->register();
 
-		$this->assertSame( 10, has_action( 'init', array( $plugin, 'load_textdomain' ) ) );
-		$this->assertFalse( has_action( 'plugins_loaded', array( $plugin, 'load_textdomain' ) ) );
-
-		$plugin->load_textdomain();
-
-		// Core keeps the path in a protected property (no getter); reflection is readable on PHP 8.1+.
-		global $wp_textdomain_registry;
-		$paths = ( new \ReflectionProperty( $wp_textdomain_registry, 'custom_paths' ) )->getValue( $wp_textdomain_registry );
-		$this->assertArrayHasKey( 'x7velo', $paths );
-		$this->assertSame(
-			untrailingslashit( WP_PLUGIN_DIR . '/' . dirname( plugin_basename( X7VELO_PLUGIN_FILE ) ) . '/languages' ),
-			untrailingslashit( $paths['x7velo'] )
-		);
+		$this->assertFalse( method_exists( $plugin, 'load_textdomain' ) );
 	}
 
 	/**

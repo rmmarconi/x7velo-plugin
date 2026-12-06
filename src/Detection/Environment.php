@@ -136,13 +136,34 @@ class Environment {
 
 	/**
 	 * Absolute path of the site root (where a physical robots.txt / llms.txt is served from).
+	 *
+	 * Not ABSPATH alone: with WordPress in a subdirectory (home = example.org, siteurl =
+	 * example.org/wp) the public root is the directory above the install. Same idea as core's
+	 * get_home_path(), but derived from the home/siteurl paths instead of SCRIPT_FILENAME, so it
+	 * is correct on front-end, REST, cron and WP-CLI requests too (get_home_path() returns "/"
+	 * there). Falls back to the install directory whenever the layout isn't that simple case.
 	 */
 	public function root_path(): string {
-		return ABSPATH;
+		$install   = trailingslashit( wp_normalize_path( ABSPATH ) );
+		$home      = wp_parse_url( home_url() );
+		$site      = wp_parse_url( site_url() );
+		$home_path = trailingslashit( (string) ( $home['path'] ?? '' ) );
+		$site_path = trailingslashit( (string) ( $site['path'] ?? '' ) );
+
+		if ( ( $home['host'] ?? '' ) !== ( $site['host'] ?? '' ) || ! str_starts_with( $site_path, $home_path ) ) {
+			return $install;
+		}
+		$sub = trim( substr( $site_path, strlen( $home_path ) ), '/' );
+		if ( '' === $sub || ! str_ends_with( $install, '/' . $sub . '/' ) ) {
+			return $install;
+		}
+		return substr( $install, 0, -strlen( $sub . '/' ) );
 	}
 
 	/**
-	 * Directory above wp-content (AIOSEO writes llms.txt there).
+	 * Directory above wp-content. AIOSEO writes its physical llms.txt there (Llms::getFilePath()
+	 * hard-codes `dirname( WP_CONTENT_DIR )`), so the adapter must look in the same place; there
+	 * is no core function for the content directory's filesystem path.
 	 */
 	public function content_parent_path(): string {
 		return trailingslashit( dirname( WP_CONTENT_DIR ) );

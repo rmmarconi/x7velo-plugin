@@ -12,7 +12,7 @@ defined( 'ABSPATH' ) || exit;
 /**
  * Builds the robots.txt text the site serves, without HTTP:
  *
- * 1. a physical `ABSPATH/robots.txt` wins (read locally, bounded);
+ * 1. a physical `robots.txt` in the site root wins (read locally, bounded);
  * 2. else WP core's default output run through `apply_filters( 'robots_txt' )` in-process, with
  *    x7velo's own callback excluded (it must return its input unchanged while
  *    computing_owner_rules() is true), then SEO-plugin lines that are only added on the front

@@ -1901,14 +1901,20 @@ msgstr "Um arquivo llms.txt dá aos assistentes de IA um resumo curto do seu sit
 msgid "x7velo publishes a short site summary at /llms.txt. It only lists things already public on your site. You can turn it off any time on the Fixes tab."
 msgstr "O x7velo publica um resumo curto do site em /llms.txt. Ele só lista o que já é público no seu site. Você pode desativá-lo quando quiser na aba Correções."
 
+#. translators: Must match the WordPress core checkbox label under Settings → Reading.
+#: src/Admin/AdminPage.php:256
 #: assets/src/copy/checks.js:85
 msgid "Discourage search engines from indexing this site"
 msgstr "Evitar que mecanismos de busca indexem este site"
 
+#. translators: Must match the WordPress core button label on settings screens.
+#: src/Admin/AdminPage.php:258
 #: assets/src/copy/checks.js:86
 msgid "Save Changes"
 msgstr "Salvar alterações"
 
+#. translators: Must match the WordPress core option label under Settings → Permalinks.
+#: src/Admin/AdminPage.php:260
 #: assets/src/copy/checks.js:87
 msgid "Post name"
 msgstr "Nome do post"

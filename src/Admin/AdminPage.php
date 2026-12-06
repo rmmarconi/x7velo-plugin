@@ -245,20 +245,20 @@ final class AdminPage {
 	}
 
 	/**
-	 * WordPress core labels, translated by core, so steps match what the owner sees on that
-	 * screen (design §5.6).
+	 * Labels of WordPress core settings screens, so steps match what the owner sees on that
+	 * screen (design §5.6). Translated in the plugin's own text domain (WP.org requires it).
 	 *
 	 * @return array<string, string>
 	 */
 	private static function core_labels(): array {
-		// phpcs:disable WordPress.WP.I18n.TextDomainMismatch -- Intentionally core's own strings (design §5.6).
-		$labels = array(
-			'discourage'  => __( 'Discourage search engines from indexing this site', 'default' ),
-			'saveChanges' => __( 'Save Changes', 'default' ),
-			'postName'    => __( 'Post name', 'default' ),
+		return array(
+			/* translators: Must match the WordPress core checkbox label under Settings → Reading. */
+			'discourage'  => __( 'Discourage search engines from indexing this site', 'x7velo' ),
+			/* translators: Must match the WordPress core button label on settings screens. */
+			'saveChanges' => __( 'Save Changes', 'x7velo' ),
+			/* translators: Must match the WordPress core option label under Settings → Permalinks. */
+			'postName'    => __( 'Post name', 'x7velo' ),
 		);
-		// phpcs:enable WordPress.WP.I18n.TextDomainMismatch
-		return $labels;
 	}
 
 	/**

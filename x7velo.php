@@ -2,7 +2,7 @@
 /**
  * Plugin Name:          x7velo
  * Description:          Shoppers ask AI what to buy. See how easily AI assistants can read your store or site, and fix common problems. Free, private, no account.
- * Version:              1.0.0
+ * Version:              1.0.1
  * Requires at least:    6.6
  * Requires PHP:         8.1
  * Author:               x7velo
@@ -20,7 +20,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'X7VELO_VERSION', '1.0.0' );
+define( 'X7VELO_VERSION', '1.0.1' );
 define( 'X7VELO_PLUGIN_FILE', __FILE__ );
 
 if ( is_readable( __DIR__ . '/vendor/autoload.php' ) ) {

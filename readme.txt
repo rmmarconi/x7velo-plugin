@@ -1,10 +1,10 @@
 === x7velo ===
 Contributors: rmmarconi
-Tags: woocommerce, ai, llms.txt, structured data, robots.txt
+Tags: woocommerce, ai, audit, structured data, robots.txt
 Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 8.1
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -30,6 +30,10 @@ A store can be hard for AI assistants to read without the owner ever noticing: a
 * **Free.** Every check and every fix.
 
 The score measures how readable your store is for AI assistants, which is the part you can control. What any assistant chooses to recommend is up to that assistant.
+
+= How x7velo is different =
+
+x7velo is a checkup first, not just another llms.txt file. It finds what keeps AI assistants from reading your store (missing prices, brands, product codes, returns or delivery times, a setting that hides the site, crawler rules that block AI search) and tells you what to fix first. Its fixes are optional, and it skips anything your SEO plugin already does, so nothing is added twice.
 
 = How it works =
 
@@ -111,6 +115,11 @@ The full source, including the uncompiled JavaScript for the admin screen, is on
 
 == Changelog ==
 
+= 1.0.1 =
+* First release on WordPress.org.
+* Finds a robots.txt or llms.txt file in the site root when WordPress is installed in a subfolder.
+* Translations now come from translate.wordpress.org. Brazilian Portuguese will be back as soon as it is published there.
+
 = 1.0.0 =
 * First public release.
 * Audit with 18 checks and a score from 0 to 100, under WooCommerce → AI Readiness.
@@ -121,8 +130,8 @@ The full source, including the uncompiled JavaScript for the admin screen, is on
 
 == Upgrade Notice ==
 
-= 1.0.0 =
-First public release.
+= 1.0.1 =
+First release on WordPress.org. Better detection of robots.txt and llms.txt files when WordPress is installed in a subfolder.
 
 == Privacy ==
 

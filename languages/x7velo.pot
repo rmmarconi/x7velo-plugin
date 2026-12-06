@@ -9,7 +9,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-23T15:09:06+00:00\n"
+"POT-Creation-Date: 2026-11-26T15:18:26+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: x7velo\n"
@@ -38,6 +38,24 @@ msgstr ""
 
 #: src/Admin/AdminPage.php:108
 msgid "Open AI Readiness"
+msgstr ""
+
+#. translators: Must match the WordPress core checkbox label under Settings → Reading.
+#: src/Admin/AdminPage.php:256
+#: assets/src/copy/checks.js:85
+msgid "Discourage search engines from indexing this site"
+msgstr ""
+
+#. translators: Must match the WordPress core button label on settings screens.
+#: src/Admin/AdminPage.php:258
+#: assets/src/copy/checks.js:86
+msgid "Save Changes"
+msgstr ""
+
+#. translators: Must match the WordPress core option label under Settings → Permalinks.
+#: src/Admin/AdminPage.php:260
+#: assets/src/copy/checks.js:87
+msgid "Post name"
 msgstr ""
 
 #: src/Admin/AdminPage.php:269
@@ -1957,18 +1975,6 @@ msgstr ""
 
 #: assets/src/copy/checks.js:70
 msgid "x7velo publishes a short site summary at /llms.txt. It only lists things already public on your site. You can turn it off any time on the Fixes tab."
-msgstr ""
-
-#: assets/src/copy/checks.js:85
-msgid "Discourage search engines from indexing this site"
-msgstr ""
-
-#: assets/src/copy/checks.js:86
-msgid "Save Changes"
-msgstr ""
-
-#: assets/src/copy/checks.js:87
-msgid "Post name"
 msgstr ""
 
 #: assets/src/copy/checks.js:91

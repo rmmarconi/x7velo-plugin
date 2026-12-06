@@ -7,7 +7,7 @@ an account and makes no external requests.
 
 - Install: [wordpress.org/plugins/x7velo](https://wordpress.org/plugins/x7velo/) (listing pending review)
 - Website: [x7velo.com](https://x7velo.com)
-- This release: `v1.0.0`. Requires WordPress 6.6+, PHP 8.1+, WooCommerce.
+- This release: `v1.0.1`. Requires WordPress 6.6+, PHP 8.1+, WooCommerce.
 
 This repository is a read-only mirror of the plugin, updated once per release. Each release is a
 single commit, tagged `vX.Y.Z`.

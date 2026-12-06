@@ -17,6 +17,7 @@
 		"WP_DEBUG_DISPLAY": false,
 		"SCRIPT_DEBUG": false,
 		"WP_ENVIRONMENT_TYPE": "local",
-		"DISABLE_WP_CRON": true
+		"DISABLE_WP_CRON": true,
+		"WP_MEMORY_LIMIT": "256M"
 	}
 }

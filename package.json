@@ -1,6 +1,6 @@
 {
 	"name": "x7velo-admin",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"private": true,
 	"description": "x7velo WP-admin dashboard (AI Readiness).",
 	"license": "GPL-2.0-or-later",

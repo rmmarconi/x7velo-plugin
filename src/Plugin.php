@@ -58,19 +58,7 @@ final class Plugin {
 	 */
 	public function register(): void {
 		add_action( 'before_woocommerce_init', array( $this, 'declare_wc_compatibility' ) );
-		add_action( 'init', array( $this, 'load_textdomain' ) );
 		add_action( 'plugins_loaded', array( $this, 'boot' ) );
-	}
-
-	/**
-	 * Registers the bundled translations in languages/ (on `init`, never earlier: WP 6.7+ warns
-	 * about translations loaded before it).
-	 *
-	 * Language packs from translate.wordpress.org (wp-content/languages/plugins) take precedence
-	 * over the bundled files when both exist.
-	 */
-	public function load_textdomain(): void {
-		load_plugin_textdomain( 'x7velo', false, dirname( plugin_basename( $this->file ) ) . '/languages' );
 	}
 
 	/**
