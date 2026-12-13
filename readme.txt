@@ -1,10 +1,10 @@
-=== x7velo ===
+=== x7velo – Get Found by AI for WooCommerce ===
 Contributors: rmmarconi
 Tags: woocommerce, ai, audit, structured data, robots.txt
 Requires at least: 6.6
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -115,6 +115,10 @@ The full source, including the uncompiled JavaScript for the admin screen, is on
 
 == Changelog ==
 
+= 1.0.2 =
+* New name: x7velo – Get Found by AI for WooCommerce.
+* Tested with WordPress 7.2.
+
 = 1.0.1 =
 * First release on WordPress.org.
 * Finds a robots.txt or llms.txt file in the site root when WordPress is installed in a subfolder.
@@ -129,6 +133,9 @@ The full source, including the uncompiled JavaScript for the admin screen, is on
 * Available in English and Brazilian Portuguese.
 
 == Upgrade Notice ==
+
+= 1.0.2 =
+The plugin has a new name. No functional changes.
 
 = 1.0.1 =
 First release on WordPress.org. Better detection of robots.txt and llms.txt files when WordPress is installed in a subfolder.

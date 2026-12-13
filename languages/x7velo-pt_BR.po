@@ -14,7 +14,6 @@ msgstr ""
 "X-Domain: x7velo\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#. Plugin Name of the plugin
 #. Author of the plugin
 #: x7velo.php
 msgid "x7velo"
@@ -2622,3 +2621,8 @@ msgstr "A política de devolução será adicionada quando você a definir em Co
 #: assets/src/copy/dialogs.js:350
 msgid "Delivery times will be added once you set them in Settings."
 msgstr "Os prazos de entrega serão adicionados quando você os definir em Configurações."
+
+#. Plugin Name of the plugin
+#: x7velo.php
+msgid "x7velo – Get Found by AI for WooCommerce"
+msgstr "x7velo – Seja encontrado pela IA, para WooCommerce"
